@@ -9,6 +9,7 @@ With agents writing most of the code, verification is the real job again: define
 #### 🛠️ Building
 
 - **[Parliq](https://github.com/kristofsbe/Parliq)**: local voice dictation for macOS, written in Rust. Hold a key, speak, and your exact words paste into the focused app. On-device models only: no cloud, no LLM rewriting. Measures speed from key-up to text.
+- **[MCRH](https://github.com/kristofsbe/MCRH)**: Dynamics 365 and Power Platform solution for manufacturing complaints. Dataverse plug-ins in C#, a closure Custom API, PCF controls and a React code app, with an outbox integration to a simulated Finance & Operations. Runs locally in Docker with synthetic data.
 - **[atelier](https://github.com/kristofsbe/atelier)**: local infinite canvas where AI agents design in plain HTML and CSS while you watch, select, and comment. Connects to agents over MCP.
 - **[awake](https://github.com/kristofsbe/awake)**: fail-safe keep-awake utility for Apple Silicon Macs, written in Rust. Includes a CLI, a menu bar panel, and a guarded lid-closed mode. Always releases on its own.
 
